@@ -1,0 +1,28 @@
+<div class="container py-4">
+  <h2 class="mb-4 text-primary">Power BI Dynamic Embed Demo</h2>
+
+  <div class="input-group mb-3">
+    <input
+      type="text"
+      [(ngModel)]="newUrl"
+      placeholder="Paste Power BI embed URL here"
+      class="form-control"
+    />
+    <button
+      class="btn btn-primary"
+      (click)="updateEmbedUrl()"
+      [disabled]="!newUrl.trim()"
+    >
+      Load Report
+    </button>
+  </div>
+
+  <div class="ratio ratio-16x9 border">
+    <iframe
+      *ngIf="embedUrl"
+      [src]="embedUrl | safeUrl"
+      frameborder="0"
+      allowfullscreen="true"
+    ></iframe>
+  </div>
+</div>

@@ -1,59 +1,44 @@
-# AngularPowerbiDemo
+# 📊 Angular Power BI Embedding
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 20.1.4.
+This is a simple Angular 17 app that demonstrates how to dynamically embed Power BI reports using iframe. It supports responsive layout, user input to change embed URL at runtime, and uses a custom pipe to securely render dynamic URLs.
 
-## Development server
+> 🔥 Built as a practical showcase of embedding Power BI into Angular apps — perfect for dashboards, BI portals, or internal analytics tools.
 
-To start a local development server, run:
+---
+
+## 🚀 Features
+
+- ✅ **Dynamic Embed URL**: Paste any Power BI public embed URL and preview it instantly
+- ✅ **Responsive Layout**: Clean, mobile-friendly UI using Bootstrap 5
+- ✅ **Safe URL Handling**: Uses Angular’s `DomSanitizer` via a custom `safeUrl` pipe
+- ✅ **Standalone Angular Components**: Built using Angular’s modern standalone API
+
+---
+
+## 🖼️ Screenshot
+
+![Demo Screenshot](./screenshot.png)
+
+---
+
+## 🧪 How to Run Locally
+
+Make sure you have Node.js and Angular CLI installed.
 
 ```bash
+git clone https://github.com/YOUR_USERNAME/angular-powerbi-embed.git
+cd angular-powerbi-embed
+npm install
 ng serve
 ```
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+🔧 Tech Stack
+Angular 17 (standalone components)
 
-## Code scaffolding
+Bootstrap 5
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+Power BI Embedded
 
-```bash
-ng generate component component-name
-```
+TypeScript
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
-
-```bash
-ng generate --help
-```
-
-## Building
-
-To build the project run:
-
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+HTML5
